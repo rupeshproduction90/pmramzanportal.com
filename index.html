@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>وزیراعظم رمضان پیکج 2026</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for better Urdu readability -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0fdf4; /* Light green background */
+        }
+        .urdu-text {
+            font-family: 'Noto Nastaliq Urdu', serif;
+            line-height: 2;
+        }
+        /* Fix LTR inputs in RTL layout */
+        .input-ltr {
+            direction: ltr;
+            text-align: left;
+        }
+        .input-ltr::placeholder {
+            text-align: right;
+            direction: rtl;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center pb-10">
+
+    <!-- Header Section -->
+    <header class="w-full bg-green-700 text-white shadow-md rounded-b-3xl">
+        <div class="max-w-3xl mx-auto px-4 py-8 text-center">
+            <!-- Moon/Star Icon SVG -->
+            <svg class="w-12 h-12 mx-auto text-yellow-300 mb-3" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8c1.66 0 3.2.51 4.47 1.38-2.6.93-4.47 3.46-4.47 6.62 0 3.16 1.87 5.69 4.47 6.62-1.27.87-2.81 1.38-4.47 1.38z"></path>
+            </svg>
+            <h1 class="text-3xl md:text-4xl font-bold urdu-text mb-2 text-yellow-50">وزیراعظم رمضان پیکج 2026</h1>
+            <p class="text-green-100 text-sm md:text-base font-medium">حکومتِ پاکستان - Prime Minister Ramzan Relief Package</p>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="w-full max-w-lg mx-auto px-4 mt-8">
+        <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-green-100">
+            
+            <div class="p-6 md:p-8">
+                <p class="text-gray-700 text-center text-sm md:text-base mb-6 urdu-text border-b border-gray-100 pb-4">
+                    حکومتِ پاکستان کی جانب سے رمضان المبارک کے مقدس مہینے میں مستحق خاندانوں کی مالی معاونت کے لیے یہ فارم فراہم کیا جا رہا ہے۔ براہِ کرم اپنی درست معلومات درج کریں۔
+                </p>
+
+                <form id="ramzanForm" class="space-y-5">
+                    
+                    <!-- Name Field -->
+                    <div>
+                        <label for="name" class="block text-gray-700 font-bold mb-1 urdu-text">نام / Full Name <span class="text-red-500">*</span></label>
+                        <input type="text" id="name" name="name" placeholder="اپنا نام درج کریں" required
+                            class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-green-500 focus:border-green-500 outline-none transition-colors duration-200">
+                    </div>
+
+                    <!-- Mobile Field -->
+                    <div>
+                        <label for="mobile" class="block text-gray-700 font-bold mb-1 urdu-text">موبائل نمبر / Mobile Number <span class="text-red-500">*</span></label>
+                        <input type="tel" id="mobile" name="mobile" placeholder="مثلاً 03001234567" required maxlength="11" pattern="^03[0-9]{9}$"
+                            title="براہ کرم درست پاکستانی موبائل نمبر درج کریں (مثلاً 03001234567)"
+                            class="input-ltr w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-green-500 focus:border-green-500 outline-none transition-colors duration-200">
+                    </div>
+
+                    <!-- Email Field -->
+                    <div>
+                        <label for="email" class="block text-gray-700 font-bold mb-1 urdu-text">ای میل / Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="example@mail.com"
+                            class="input-ltr w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-green-500 focus:border-green-500 outline-none transition-colors duration-200">
+                    </div>
+
+                    <!-- CNIC Field -->
+                    <div>
+                        <label for="cnic" class="block text-gray-700 font-bold mb-1 urdu-text">شناختی کارڈ نمبر / CNIC <span class="text-red-500">*</span></label>
+                        <input type="text" id="cnic" name="cnic" placeholder="12345-1234567-1" required maxlength="15"
+                            class="input-ltr w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-green-500 focus:border-green-500 outline-none transition-colors duration-200">
+                    </div>
+
+                    <!-- Children Field -->
+                    <div>
+                        <label for="children" class="block text-gray-700 font-bold mb-1 urdu-text">بچوں کی تعداد / Children <span class="text-red-500">*</span></label>
+                        <input type="number" id="children" name="children" placeholder="مثلاً 2" required min="0" max="20"
+                            class="input-ltr w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-green-500 focus:border-green-500 outline-none transition-colors duration-200">
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" id="submitBtn" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-4 rounded-lg urdu-text text-lg transition-colors duration-300 flex justify-center items-center shadow-md">
+                        <span>جمع کروائیں / Submit</span>
+                        <!-- Loading Spinner (Hidden initially) -->
+                        <svg id="spinner" class="animate-spin mr-3 h-5 w-5 text-white hidden mr-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                        </svg>
+                    </button>
+
+                    <!-- Success Message -->
+                    <div id="successMsg" class="hidden bg-green-50 border border-green-200 text-green-700 px-4 py-3 rounded relative text-center mt-4">
+                        <strong class="font-bold urdu-text">مبارک ہو!</strong>
+                        <span class="block sm:inline urdu-text">آپ کی درخواست کامیابی کے ساتھ جمع ہو گئی ہے۔</span>
+                    </div>
+                </form>
+
+                <!-- Instructions & Disclaimers -->
+                <div class="mt-8 space-y-3 bg-gray-50 p-4 rounded-lg border border-gray-200">
+                    <ul class="text-xs md:text-sm text-gray-600 urdu-text space-y-2 list-disc list-inside">
+                        <li>براہِ کرم اپنی درست اور مکمل معلومات فراہم کریں۔</li>
+                        <li>غلط یا نامکمل معلومات کی صورت میں درخواست مسترد کی جا سکتی ہے۔</li>
+                        <li class="font-sans text-left mt-2" dir="ltr">Only eligible families will be included. Verification may be conducted.</li>
+                    </ul>
+                </div>
+                
+                <div class="mt-4 text-[10px] md:text-xs text-center text-gray-400 font-sans" dir="ltr">
+                    This portal is a simulation created for registration purposes related to the Prime Minister Ramzan Package 2026. Submission of this form does not guarantee eligibility.
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // CNIC Auto-formatting script (xxxxx-xxxxxxx-x)
+        const cnicInput = document.getElementById('cnic');
+        cnicInput.addEventListener('input', function (e) {
+            let x = e.target.value.replace(/\D/g, '').match(/(\d{0,5})(\d{0,7})(\d{0,1})/);
+            e.target.value = !x[2] ? x[1] : x[1] + '-' + x[2] + (x[3] ? '-' + x[3] : '');
+        });
+
+        // Form submission handling
+        document.getElementById('ramzanForm').addEventListener('submit', function(e){
+            e.preventDefault();
+            
+            const btn = document.getElementById('submitBtn');
+            const spinner = document.getElementById('spinner');
+            const successMsg = document.getElementById('successMsg');
+            
+            // Show loading state
+            btn.disabled = true;
+            spinner.classList.remove('hidden');
+            successMsg.classList.add('hidden');
+
+            // Simulate API call / processing delay
+            setTimeout(() => {
+                // Show success message
+                successMsg.classList.remove('hidden');
+                
+                // Reset form
+                this.reset();
+                
+                // Restore button state
+                btn.disabled = false;
+                spinner.classList.add('hidden');
+                
+                // Hide success message after 5 seconds
+                setTimeout(() => {
+                    successMsg.classList.add('hidden');
+                }, 5000);
+
+            }, 1500); // 1.5 seconds delay
+        });
+    </script>
+</body>
+</html>
+
